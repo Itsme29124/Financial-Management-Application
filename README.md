@@ -1,21 +1,3 @@
-<a name="readme-top"></a>
-
-<br />
-<div align="center">
-  <a href="https://budget-buddy-finance.netlify.app" target='_blank'>
-    <img src="./src/assets/main-screen.png" alt="main-page-screen" width='900'>
-<h3 align="center">Financial Management Application</h3>
-  <p align="center">
-A web application for managing your finance built using React, CSS, Redux, and Firebase.
-    <br />
-    <a href="https://github.com/LychakVlad/financial-management-app"><strong>Explore the code »</strong></a>
-    <br />
-    <br />
-    <a href="https://budget-buddy-finance.netlify.app">View Demo</a>
-  </p>
-</div>
-<!-- ABOUT THE PROJECT -->
-
 ## About The Project
 
 This web-based financial management application was created to address a personal challenge I faced while working as a server. I struggled with accurately tracking my income and saving enough to cover my tax obligations. To solve this problem, I initially developed a tax calculator using Virginia tax rates. Building upon that, I added an income tracker to monitor my earnings, an expense tracker to keep track of my spending, and a budget planner to plan my finances effectively. I am continuously working on developing and improving this product to provide comprehensive financial management solutions.
@@ -55,14 +37,6 @@ To ensure data privacy and security, the financial management application incorp
 
 ## Contact
 
-Vladislav Lychak - [@LinkedIn](https://www.linkedin.com/in/vlad-lychak/) - lycakvladislav@gmail.com
-
-Project Link: [https://budget-buddy-finance.netlify.app](https://budget-buddy-finance.netlify.app)
+Project Link: [[https://budget-buddy-finance.netlify.app](https://moneymorph2912.netlify.app/)]([https://budget-buddy-finance.netlify.app](https://moneymorph2912.netlify.app/))
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-
-[react.js]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
-[react-url]: https://reactjs.org/
